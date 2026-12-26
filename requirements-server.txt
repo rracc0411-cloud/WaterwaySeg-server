@@ -1,0 +1,6 @@
+# Extra dependencies for the WaterwaySeg inference server, on top of the CDSegNet environment.
+# CDSegNet itself requires torch==2.1.0 (cu118), spconv-cu118, flash-attn, pointops, etc.;
+# install those following CDSegNet/README.md first, then install this file.
+fastapi==0.124.4
+uvicorn==0.33.0
+python-multipart==0.0.20

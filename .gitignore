@@ -1,0 +1,13 @@
+# Runtime data and logs (created next to server/, i.e. in the deployment root)
+server_runtime/
+.envs/
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Model weights / archives / local logs
+*.pth
+*.zip
+*.log

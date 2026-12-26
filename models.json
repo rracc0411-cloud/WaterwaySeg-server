@@ -1,0 +1,28 @@
+{
+  "models": [
+    {
+      "model_id": "cdsegnet_underwater_5cls",
+      "display_name": "GRC-CDSegNet",
+      "version": "v1.0",
+      "scene_type": "underwater_5cls",
+      "fusion_strategy": "equal_weight_prob",
+      "class_version": "1.0",
+      "num_classes": 5,
+      "class_names": ["河床", "软体排", "抛石", "透水框架", "坝体"],
+      "weight_file": "exp/down/CDSegNet_PointRoPE_CoordV2_MatchedReference.pth",
+      "config_file": "exp/down/CDSegNet_PointRoPE_CoordV2_MatchedReference.py"
+    },
+    {
+      "model_id": "cdsegnet_above_water_9cls",
+      "display_name": "CDSegNet-BAMR",
+      "version": "v1.0",
+      "scene_type": "above_water_9cls",
+      "fusion_strategy": "grid_25m_tile",
+      "class_version": "1.0",
+      "num_classes": 9,
+      "class_names": ["沙地", "林地", "护滩", "水体", "绿地", "抛石", "护岸", "裸地", "道路"],
+      "weight_file": "exp/up/CDSegNet_BAMR_v2_CoordV2_v3.pth",
+      "config_file": "exp/up/CDSegNet_BAMR_v2_CoordV2_v3.py"
+    }
+  ]
+}
